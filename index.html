@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A calm, clear dashboard for planning your day with My Daily Tasks.">
+  <title>My Daily Tasks | Daily planner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="My Daily Tasks home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="m7.5 12.5 3 3 6-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M20 12a8 8 0 1 1-2.35-5.65" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>My Daily Tasks</span>
+      </a>
+      <div class="topbar-date">
+        <span class="date-label">TODAY</span>
+        <time datetime="2026-12-25">Friday, December 25, 2026</time>
+      </div>
+      <a class="profile-chip" href="#main-content" aria-label="Raza Hayyat, your task dashboard">
+        <span class="avatar" aria-hidden="true">R</span>
+        <span class="profile-name">Raza Hayyat</span>
+      </a>
+    </header>
+
+    <main id="main-content" class="dashboard">
+      <section class="welcome-row" aria-labelledby="welcome-title">
+        <div>
+          <p class="eyebrow">YOUR PERSONAL PLANNER</p>
+          <h1 id="welcome-title">A little progress goes a long way.</h1>
+          <p class="welcome-copy">Welcome back, Raza. Here’s your plan for today.</p>
+        </div>
+        <div class="day-note">
+          <span class="day-note-icon" aria-hidden="true">✦</span>
+          <span><strong>Make today count</strong><br>One task at a time.</span>
+        </div>
+      </section>
+
+      <section class="summary-grid" aria-label="Task summary">
+        <article class="summary-card summary-total">
+          <span class="summary-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <div><p class="summary-label">Total tasks</p><p class="summary-value">5 <span>on your list</span></p></div>
+          <span class="summary-decoration" aria-hidden="true">01</span>
+        </article>
+        <article class="summary-card summary-active">
+          <span class="summary-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <div><p class="summary-label">Active tasks</p><p class="summary-value">3 <span>still to do</span></p></div>
+          <span class="summary-decoration" aria-hidden="true">02</span>
+        </article>
+        <article class="summary-card summary-completed">
+          <span class="summary-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="m7 12 3.2 3.2L17.5 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg>
+          </span>
+          <div><p class="summary-label">Completed</p><p class="summary-value">2 <span>nicely done</span></p></div>
+          <span class="summary-decoration" aria-hidden="true">03</span>
+        </article>
+      </section>
+
+      <div class="content-grid">
+        <section class="panel add-panel" aria-labelledby="add-task-heading">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">START SOMETHING</p>
+              <h2 id="add-task-heading">Add a task</h2>
+            </div>
+            <span class="heading-icon" aria-hidden="true">＋</span>
+          </div>
+          <p class="panel-intro">Capture what’s on your mind and make room for what matters.</p>
+
+          <form class="task-form">
+            <div class="form-field">
+              <label for="task-title">Task title</label>
+              <input id="task-title" name="task-title" type="text" placeholder="e.g. Prepare project outline">
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="due-date">Due date</label>
+                <input id="due-date" name="due-date" type="date">
+              </div>
+              <div class="form-field">
+                <label for="priority">Priority</label>
+                <select id="priority" name="priority">
+                  <option value="" selected disabled>Select level</option>
+                  <option value="low">Low</option>
+                  <option value="medium">Medium</option>
+                  <option value="high">High</option>
+                </select>
+              </div>
+            </div>
+            <button class="button button-primary add-button" type="button">
+              <span aria-hidden="true">＋</span> Add task
+            </button>
+          </form>
+
+          <div class="gentle-reminder">
+            <span class="reminder-spark" aria-hidden="true">✳</span>
+            <p><strong>A gentle reminder</strong><br>Progress, not perfection. You’ve got this.</p>
+          </div>
+        </section>
+
+        <section class="panel tasks-panel" aria-labelledby="tasks-heading">
+          <div class="tasks-topline">
+            <div>
+              <p class="eyebrow">YOUR DAY, IN FOCUS</p>
+              <h2 id="tasks-heading">Today’s tasks <span class="task-count">05</span></h2>
+            </div>
+            <span class="list-date">DEC 25</span>
+          </div>
+          <div class="task-toolbar">
+            <p class="filter-label">Show:</p>
+            <div class="filter-group" role="group" aria-label="Filter tasks">
+              <button class="filter-button is-selected" type="button" aria-pressed="true">All <span>5</span></button>
+              <button class="filter-button" type="button" aria-pressed="false">Active <span>3</span></button>
+              <button class="filter-button" type="button" aria-pressed="false">Completed <span>2</span></button>
+            </div>
+          </div>
+
+          <ul class="task-list">
+            <li class="task-item">
+              <label class="task-check">
+                <input type="checkbox" aria-label="Mark Review project proposal as complete">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+              </label>
+              <div class="task-details">
+                <p class="task-title">Review project proposal</p>
+                <p class="task-meta"><span class="priority-badge priority-high">High</span><span class="due-date"><span aria-hidden="true">◷</span> Today, 11:00 AM</span></p>
+              </div>
+              <div class="task-actions">
+                <button class="icon-button" type="button" aria-label="Edit Review project proposal"><svg viewBox="0 0 24 24" fill="none"><path d="m14 5 5 5M4 20l4.2-.8L19 8.4a2.1 2.1 0 0 0-3-3L5.2 16.2 4 20Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <button class="icon-button delete-button" type="button" aria-label="Delete Review project proposal"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              </div>
+            </li>
+            <li class="task-item">
+              <label class="task-check">
+                <input type="checkbox" aria-label="Mark Send invoice to client as complete">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+              </label>
+              <div class="task-details">
+                <p class="task-title">Send invoice to client</p>
+                <p class="task-meta"><span class="priority-badge priority-medium">Medium</span><span class="due-date"><span aria-hidden="true">◷</span> Today, 2:30 PM</span></p>
+              </div>
+              <div class="task-actions">
+                <button class="icon-button" type="button" aria-label="Edit Send invoice to client"><svg viewBox="0 0 24 24" fill="none"><path d="m14 5 5 5M4 20l4.2-.8L19 8.4a2.1 2.1 0 0 0-3-3L5.2 16.2 4 20Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <button class="icon-button delete-button" type="button" aria-label="Delete Send invoice to client"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              </div>
+            </li>
+            <li class="task-item">
+              <label class="task-check">
+                <input type="checkbox" aria-label="Mark Pick up groceries as complete">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+              </label>
+              <div class="task-details">
+                <p class="task-title">Pick up groceries</p>
+                <p class="task-meta"><span class="priority-badge priority-low">Low</span><span class="due-date"><span aria-hidden="true">◷</span> Today, 5:00 PM</span></p>
+              </div>
+              <div class="task-actions">
+                <button class="icon-button" type="button" aria-label="Edit Pick up groceries"><svg viewBox="0 0 24 24" fill="none"><path d="m14 5 5 5M4 20l4.2-.8L19 8.4a2.1 2.1 0 0 0-3-3L5.2 16.2 4 20Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <button class="icon-button delete-button" type="button" aria-label="Delete Pick up groceries"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              </div>
+            </li>
+            <li class="task-item is-completed">
+              <label class="task-check">
+                <input type="checkbox" checked aria-label="Mark Morning workout as incomplete">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+              </label>
+              <div class="task-details">
+                <p class="task-title">Morning workout</p>
+                <p class="task-meta"><span class="priority-badge priority-low">Low</span><span class="due-date"><span aria-hidden="true">✓</span> Completed at 8:15 AM</span></p>
+              </div>
+              <div class="task-actions">
+                <button class="icon-button" type="button" aria-label="Edit Morning workout"><svg viewBox="0 0 24 24" fill="none"><path d="m14 5 5 5M4 20l4.2-.8L19 8.4a2.1 2.1 0 0 0-3-3L5.2 16.2 4 20Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <button class="icon-button delete-button" type="button" aria-label="Delete Morning workout"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              </div>
+            </li>
+            <li class="task-item is-completed">
+              <label class="task-check">
+                <input type="checkbox" checked aria-label="Mark Reply to team emails as incomplete">
+                <span class="custom-checkbox" aria-hidden="true"></span>
+              </label>
+              <div class="task-details">
+                <p class="task-title">Reply to team emails</p>
+                <p class="task-meta"><span class="priority-badge priority-medium">Medium</span><span class="due-date"><span aria-hidden="true">✓</span> Completed at 9:40 AM</span></p>
+              </div>
+              <div class="task-actions">
+                <button class="icon-button" type="button" aria-label="Edit Reply to team emails"><svg viewBox="0 0 24 24" fill="none"><path d="m14 5 5 5M4 20l4.2-.8L19 8.4a2.1 2.1 0 0 0-3-3L5.2 16.2 4 20Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <button class="icon-button delete-button" type="button" aria-label="Delete Reply to team emails"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 13h10l1-13M9 7V4h6v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              </div>
+            </li>
+          </ul>
+          <div class="list-footer"><span class="footer-dot" aria-hidden="true"></span> You’re making steady progress. Keep it up!</div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 <strong>My Daily Tasks</strong></span>
+      <span>Created with care for <strong>DigiSkills 3.0</strong></span>
+    </footer>
+  </div>
+</body>
+</html>
